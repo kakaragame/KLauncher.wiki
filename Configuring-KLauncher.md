@@ -1,4 +1,4 @@
-Inside your users directory. (/home/{user} on Linux, %APP_DATA% on Windows). Create a new folder called `.kakara`.
+Inside your users directory. (/home/{user} on Linux, %APPDATA% on Windows). Create a new folder called `.kakara`.
 
 
 Inside that folder you will need to create one new file. `settings.yml`
